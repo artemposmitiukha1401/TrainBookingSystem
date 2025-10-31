@@ -1,0 +1,64 @@
+body {
+  background-color: #02343f;
+}
+#search-form {
+  display: flex;
+  color: #f0edcc;
+  gap: 2rem;
+  align-items: center;
+  padding: 1.5rem;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 1.5rem;
+}
+select {
+  color: #f0edcc;
+  font-size: 1rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+input {
+  color: #f0edcc;
+  font-size: 1rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+button {
+  color: #f0edcc;
+  font-size: 1.5rem;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+p,
+h2,
+th,
+td {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 1.5rem;
+  color: #f0edcc;
+}
+#booking {
+  padding: 1.5rem;
+}
+
+#seats-list {
+  display: grid;
+  grid-template-columns: repeat(14, 1fr);
+  gap: 0.5rem;
+  max-width: 60rem;
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+.seats {
+  font-size: 1.5rem;
+  border: 1px solid #f0edcc;
+}
+tr {
+  display: flex;
+  gap: 6rem;
+}

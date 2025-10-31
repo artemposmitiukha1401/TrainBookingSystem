@@ -1,10 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
-</head>
-<body>
-$END$
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ticket Reservation</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <form id="search-form">
+      <label for="destination-selection">Choose your destination: </label>
+      <select name="destination" id="destination-selection">
+        <option value="Odesa - Kyiv">Odesa - Kyiv</option>
+        <option value="Lviv - Kyiv">Lviv - Kyiv</option>
+        <option value="Kharkiv - Poltava">Kharkiv - Poltava</option>
+      </select>
+
+      <label for="trip-date">Choose wanted date: </label>
+      <input type="date" name="trip-date" id="trip-date" />
+
+      <button id="check" type="submit">Check</button>
+    </form>
+
+    <template id="trip-template">
+      <div>
+        <div id="seats-list"></div>
+      </div>
+    </template>
+
+    <div id="booking">
+      <p id="total-price">0</p>
+      <button id="check-price">Check Price</button>
+      <button id="book">Book</button>
+      <h2>My Tickets</h2>
+      <table id="tickets-table">
+        <thead>
+          <tr>
+            <th>Direction</th>
+            <th>Date</th>
+            <th>Seat</th>
+            <th>Price</th>
+          </tr>
+        </thead>
+        <tbody id="tickets-body"></tbody>
+      </table>
+    </div>
+    <template id="my-tickets">
+      <tr>
+        <td class="destination"></td>
+        <td class="date"></td>
+        <td class="seat"></td>
+        <td class="price"></td>
+      </tr>
+    </template>
+
+    <script src="./index.js"></script>
+  </body>
 </html>
