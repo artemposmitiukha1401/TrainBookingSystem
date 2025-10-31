@@ -88,13 +88,13 @@ document.getElementById("book").addEventListener("click", function () {
   for (let i = 0; i < checkboxes.length; i++) {
     let ticketTemplateClone = ticketTemplate.content.cloneNode(true);
 
-    const ticketsBody = document.getElementById("tickets-body");
+    const tickets = document.getElementById("tickets");
     ticketTemplateClone.querySelector(".destination").textContent = currentTrip.destination;
     ticketTemplateClone.querySelector(".date").textContent = currentTrip.tripDate;
     ticketTemplateClone.querySelector(".seat").textContent = checkboxes[i].value;
     ticketTemplateClone.querySelector(".price").textContent = currentTrip.ticketPrice;
 
     RemoveSeats();
-    ticketsBody.appendChild(ticketTemplateClone);
+    tickets.appendChild(ticketTemplateClone);
   }
 });
